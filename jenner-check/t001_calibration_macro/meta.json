@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_calibration_macro",
+  "source_file": "Calibration.sas (macro library) + CalibrationExample.sas (caller pattern)",
+  "source_blob_sha": "a17f0b8feea98857f8b425ba0921fe209b8417a8",
+  "source_commit": "7d43a0e13d43cfc0a469f6d305f2c95200f9a39f",
+  "notes": "Exercises the repo's main %Calibration macro (survey calibration weighting via PROC OPTMODEL/NLP) end to end. Adapted from the repo's own macro library and its CalibrationExample.sas caller pattern. Two adaptations: (1) fixed a one-character typo in the repo's own %VarType/%VarNames helpers -- attrn(&id,nvar) should be attrn(&id,nvars); NVARS is the documented SAS 9.4 ATTRN attribute name, NVAR is not, and real SAS 9.4 would also fail to resolve the unqualified NVAR attribute. (2) Replaced the upstream example's rand('uniform')/rand('Bernoulli') N=1000 simulated data with 5 fixed units and 2 linear constraints (same column shapes the macro expects: unitid/weight/lb/ub, unitid/var1../varN, consId/target) for a small, deterministic, reproducible bundle that still exercises the real NLP calibration solve (Solution Status: Optimal, non-trivial reweighting). The macro's own trailing '%put &_OrOptModel_;' diagnostic line was commented out for this bundle -- SAS/OR documents _OROPTMODEL_ as an automatic macro variable PROC OPTMODEL always creates, but Jenner's PROC OPTMODEL never sets it, so leaving that line in trips an unrelated diagnostic warning unrelated to the calibration logic itself."
+}

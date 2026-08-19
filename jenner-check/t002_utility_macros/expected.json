@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-19T12:26:00Z",
+  "_captured_run_id": "r_55d5d0327cee4a348e376d8bd40a8784",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOBS_CLASS=[19]",
+    "VARTYPE_ALL=[C C N N N]",
+    "VARNAMES_ALL=[Name Sex Age Height Weight]",
+    "VAREXIST_NAME=[1]",
+    "VAREXIST_FOO=[0]",
+    "VARLEN_NAME=[8]"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
