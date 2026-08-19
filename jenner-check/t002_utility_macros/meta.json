@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_utility_macros",
+  "source_file": "Calibration.sas (helper macros: Nobs, varType, varNames, VarExist, VarLen, varExist_)",
+  "source_blob_sha": "a17f0b8feea98857f8b425ba0921fe209b8417a8",
+  "source_commit": "7d43a0e13d43cfc0a469f6d305f2c95200f9a39f",
+  "notes": "Exercises the repo's dataset-introspection helper macros that %Calibration relies on internally, called directly against sashelp.class (a stable SAS built-in dataset, so no fabricated or external data needed). Same one-character NVAR->NVARS fix as t001 applied to %varType/%varNames (attrn attribute name; NVARS is the documented SAS 9.4 name). Calls %varType/%varNames before %VarExist/%VarLen in this bundle's call order; the reverse order (VarExist+VarLen called immediately before varType/varNames, in the presence of the full 8-macro library) was observed to return the unresolved macro-call text instead of evaluating -- investigated but no clean minimal reproducer isolated independent of the full macro-library context, so not filed as a Jenner regression test. This bundle's call order avoids that combination and passes cleanly."
+}

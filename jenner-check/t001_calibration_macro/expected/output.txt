@@ -1,0 +1,32 @@
+
+                        The OPTMODEL Procedure
+
+                           Problem Summary
+  Objective Sense               Minimization
+  Objective Function            DISTANCE
+  Objective Type                Nonlinear
+
+  Number of Variables           5
+  Bounded Above                 0
+  Bounded Below                 0
+  Bounded Below and Above       0
+  Free                          5
+  Fixed                         0
+
+  Number of Constraints         4
+
+                          Solution Summary
+  Solver                        NLP
+  Objective Function            DISTANCE
+  Solution Status               Optimal
+  Objective Value               1.6666666667
+
+
+  Obs  UNITID  WEIGHT
+-----  ------  ------
+    1       1   6.667
+    2       2       5
+    3       3   6.667
+    4       4       5
+    5       5   6.667
+
